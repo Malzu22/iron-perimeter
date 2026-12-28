@@ -11,6 +11,9 @@ A realistic 3D tower defense war game that plays in the browser, on a computer o
 - Ten abilities, from air strikes to supply drops
 - Tanks, soldiers, aircraft, warships and five bosses
 - Take over a gun and fire it yourself
+- A 3D showroom on the home screen: spin every gun and tank, and see how each level looks
+
+![The home screen](docs/home.jpg)
 
 | | | |
 |---|---|---|
