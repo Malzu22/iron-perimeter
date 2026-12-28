@@ -1,0 +1,23 @@
+{
+ "name": "Iron Perimeter",
+ "short_name": "Iron Perimeter",
+ "description": "Build and upgrade gun turrets to stop tanks, soldiers and aircraft. 20 battlefields and 500 battles, free in your browser.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#15170f",
+ "theme_color": "#15170f",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
